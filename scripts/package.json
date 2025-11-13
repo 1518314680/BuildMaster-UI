@@ -1,0 +1,14 @@
+{
+  "name": "buildmaster-scripts",
+  "version": "1.0.0",
+  "description": "BuildMaster utility scripts",
+  "scripts": {
+    "fetch-images": "node fetch-jd-images.js",
+    "fetch-single": "node fetch-jd-images.js --single"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
+
